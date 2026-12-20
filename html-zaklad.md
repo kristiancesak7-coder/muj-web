@@ -124,10 +124,10 @@ Stránku jde rozdělit na části i tagy, které popisují, **co** daná část 
 
 ## 🏁 Odevzdání
 
-- [ ] Všechny body základu a challenge jsou odškrtnuté
-- [ ] Vše je commitnuté a pushnuté na GitHub
-- [ ] Web běží na GitHub Pages
-- [ ] Poslední commit je označený tagem `v1`
+- [x] Všechny body základu a challenge jsou odškrtnuté
+- [x] Vše je commitnuté a pushnuté na GitHub
+- [x] Web běží na GitHub Pages
+- [x] Poslední commit je označený tagem `v1`
 
 Jak vytvořit tag ve VS Code najdeš v [návodu](00-navod-github.md#️-označení-verze-tagem-konec-milníku).
 
